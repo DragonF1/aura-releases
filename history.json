@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.18.0",
+   "date": "2026-12-30",
+   "notes": "### New\n- Settings has a Replay tour button in its Information tab, to go through the setup tour again.\n### Changes\n- The setup tour is new: four short steps for the injectable or the proxy, whichever you use, and it opens each page for you.\n- On Windows, Launch now starts the injectable unless you picked the proxy yourself.\n### Fixes\n- You can switch back to the injectable while the proxy is locked because no Microsoft account is signed in.\n"
+  },
+  {
    "version": "1.17.2",
    "date": "2026-12-30",
    "notes": "### Changes\n- Injectable no longer carries a beta label when you choose what to launch.\n"
