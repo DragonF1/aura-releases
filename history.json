@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.16.0",
+   "date": "2026-12-30",
+   "notes": "### New\n- Session Stats: your wins, losses, winstreak, FKDR, final kills and beds broken since you started playing, on screen while you play Bed Wars.\n- .session shows your session in chat, and .session reset starts it over.\n- Auto launch: the launcher can press Launch by itself when it opens.\n- After launch: the launcher can stay open, minimize or hide next to the clock once Aura is in your game.\n- Automatic updates: the launcher can install a new version by itself when it opens, instead of asking first.\n### Fixes\n- Closing the launcher no longer takes Aura out of your game.\n### Changes\n- Opening the launcher while it is already open brings its window back instead of starting a second one.\n"
+  },
+  {
    "version": "1.15.1",
    "date": "2026-12-30",
    "notes": "### Removed\n- Aura no longer shows your game on your Discord profile, and its setting is gone from the launcher.\n"
