@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.14.15",
+   "date": "2026-12-30",
+   "notes": "### Fixes\n- Notes and console lines on the dashboard use the free space below them instead of being cut off after one line.\n"
+  },
+  {
    "version": "1.14.14",
    "date": "2026-12-30",
    "notes": "### Changes\n- The changelog of every version is split into New, Fixes, Changes and Removed, and small versions no longer all carry a red Hotfix badge.\n"
