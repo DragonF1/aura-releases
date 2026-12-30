@@ -1,0 +1,452 @@
+{
+ "versions": [
+  {
+   "version": "1.14.13",
+   "date": "2026-12-30",
+   "notes": [
+    "Changelogs in the launcher list every version again, and new notes show up without an update."
+   ]
+  },
+  {
+   "version": "1.14.12",
+   "date": "2026-12-29",
+   "notes": [
+    "Switching accounts no longer fills chat with \"Nick came off\" lines: the first read on each account is silent.",
+    "More than three nicks coming off at once share one line, with the names on hover."
+   ]
+  },
+  {
+   "version": "1.14.10",
+   "date": "2026-12-29",
+   "notes": [
+    "Your block list is read by itself each time you join Hypixel, out of sight, and Aura speaks up only when a nick came off.",
+    ".blocksync works now: it never recognised Hypixel's list before. It also names the setting the way the menu does."
+   ]
+  },
+  {
+   "version": "1.14.9",
+   "date": "2026-12-29",
+   "notes": [
+    "The launch button fades softly between its states instead of snapping."
+   ]
+  },
+  {
+   "version": "1.14.8",
+   "date": "2026-12-29",
+   "notes": [
+    "The separate Stop button is gone. Point at the launch button while Aura runs and it turns red; click it to stop."
+   ]
+  },
+  {
+   "version": "1.14.7",
+   "date": "2026-12-29",
+   "notes": [
+    "Quick Stop is now called Stop, and it no longer shows while Aura is downloading."
+   ]
+  },
+  {
+   "version": "1.14.6",
+   "date": "2026-12-29",
+   "notes": [
+    "The installer is smaller. The launcher downloads the in-game part on the first Launch, and after that only when there is a new version."
+   ]
+  },
+  {
+   "version": "1.14.5",
+   "date": "2026-12-29",
+   "notes": [
+    "Tagged players have a skull above their heads, in the colour of their tag."
+   ]
+  },
+  {
+   "version": "1.14.4",
+   "date": "2026-12-29",
+   "notes": [
+    "One tag system: whatever a tag service says becomes one of seven Aura tags (CC, BC, CL, CH, SN, SU, AL), with the same letters and colour everywhere.",
+    "Suspicious players and alts no longer set off an alert."
+   ]
+  },
+  {
+   "version": "1.14.3",
+   "date": "2026-12-29",
+   "notes": [
+    "The nick check in the queue looks at the player list at that moment, so a nick that was listed for a blink is no longer missed. People who leave right away are skipped."
+   ]
+  },
+  {
+   "version": "1.14.2",
+   "date": "2026-12-29",
+   "notes": [
+    "The nicked player alert also works while you wait in a Bed Wars queue."
+   ]
+  },
+  {
+   "version": "1.14.1",
+   "date": "2026-12-29",
+   "notes": [
+    "Hypixel's reward book no longer opens over the game when Daily Rewards is on."
+   ]
+  },
+  {
+   "version": "1.14.0",
+   "date": "2026-12-29",
+   "notes": [
+    "Every hotkey you have set has a small cross that clears it.",
+    "Aura no longer sends chat the server would kick you for.",
+    "Aura can no longer hold up the connection to the server."
+   ]
+  },
+  {
+   "version": "1.13.3",
+   "date": "2026-12-29",
+   "notes": [
+    "Hypixel's own reward messages are hidden from chat while Daily Rewards is on."
+   ]
+  },
+  {
+   "version": "1.13.2",
+   "date": "2026-12-29",
+   "notes": [
+    "The water in the N key sloshes and bubbles while it sinks.",
+    "New wording on the reward and report cards."
+   ]
+  },
+  {
+   "version": "1.13.1",
+   "date": "2026-12-29",
+   "notes": [
+    "Friend request cards stay 7 seconds, like all the others."
+   ]
+  },
+  {
+   "version": "1.13.0",
+   "date": "2026-12-29",
+   "notes": [
+    "A card offers to open your daily reward.",
+    "A card offers to report a player Anticheat caught.",
+    "The time left on a card is shown as water in its N key."
+   ]
+  },
+  {
+   "version": "1.12.4",
+   "date": "2026-12-29",
+   "notes": [
+    "Request cards moved to the top centre, under the boss bar, and leave after 7 seconds (friend requests after 5). Notifications at the top make room for them."
+   ]
+  },
+  {
+   "version": "1.12.3",
+   "date": "2026-12-29",
+   "notes": [
+    "The Camera card from 1.7.0 was removed."
+   ]
+  },
+  {
+   "version": "1.12.1",
+   "date": "2026-12-29",
+   "notes": [
+    "The small dots next to changed sections in the menu's sidebar are gone."
+   ]
+  },
+  {
+   "version": "1.12.0",
+   "date": "2026-12-29",
+   "notes": [
+    "Your party members and their stats show in the tab list while you wait for a game."
+   ]
+  },
+  {
+   "version": "1.11.2",
+   "date": "2026-12-29",
+   "notes": [
+    "Diamond and emerald timers show in the tab list only."
+   ]
+  },
+  {
+   "version": "1.11.1",
+   "date": "2026-12-29",
+   "notes": [
+    "Tags no longer put letters next to names or recolour them in the tab list."
+   ]
+  },
+  {
+   "version": "1.10.3",
+   "date": "2026-12-29",
+   "notes": [
+    "Friend request cards leave by themselves after 5 seconds."
+   ]
+  },
+  {
+   "version": "1.10.1",
+   "date": "2026-12-29",
+   "notes": [
+    "The countdown for a disconnected bed leaves out your own team."
+   ]
+  },
+  {
+   "version": "1.8.0",
+   "date": "2026-12-29",
+   "notes": [
+    "\"Hide From Chat\" also covers tips, coins and XP, quests, Watchdog notices, the guild message, friend and guild joins, server moves and ads.",
+    "Guild invites show as a request card.",
+    "\"Out of arrows\" and \"Damage tally\" are plain on/off switches."
+   ]
+  },
+  {
+   "version": "1.7.2",
+   "date": "2026-12-29",
+   "notes": [
+    "Nothing can move command answers out of chat any more, not even a setting saved in an old profile.",
+    "Notifications sit in a fixed corner you pick. The drag-to-move editor is gone.",
+    "Party stats are a plain on/off switch."
+   ]
+  },
+  {
+   "version": "1.7.1",
+   "date": "2026-12-29",
+   "notes": [
+    "Command answers show in chat again, not where alerts go."
+   ]
+  },
+  {
+   "version": "1.7.0",
+   "date": "2026-12-29",
+   "notes": [
+    "Anticheat is back, written new: killaura, auto block, no slow and scaffold.",
+    "New Camera card: nausea, hurt shake, camera through blocks, clear water and lava. Removed again in 1.12.3."
+   ]
+  },
+  {
+   "version": "1.6.1",
+   "date": "2026-12-28",
+   "notes": [
+    "The switches in the alert lists sit at the right edge."
+   ]
+  },
+  {
+   "version": "1.6.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Every menu card has an Enabled switch that turns off everything on it and keeps its settings."
+   ]
+  },
+  {
+   "version": "1.5.1",
+   "date": "2026-12-28",
+   "notes": [
+    "Alerts can no longer go to party chat.",
+    "Speed and Magic Milk alerts are plain switches.",
+    "The sidebar highlight covers the arrow next to Map Rotation, and the line under \"More\" is gone."
+   ]
+  },
+  {
+   "version": "1.5.0",
+   "date": "2026-12-28",
+   "notes": [
+    "New order in the menu: General, Alerts, Games, Social and Settings. Hotkeys moved into Settings, and rarely used options sit under \"More\".",
+    "New Map Rotation page, with map pictures and marks for the blacklist and whitelist.",
+    "The map lists are picked from every map there is, and player lists check that a name exists.",
+    "Party stats, rush info, the bed timer and the requeue countdown can show as notifications.",
+    "Sniper joins is the only alert left with a sound.",
+    "A nick in your party is linked to its real player by itself.",
+    "The Social page shows a player's rank when you open their row.",
+    "The separate Magic Milk countdown setting is gone."
+   ]
+  },
+  {
+   "version": "1.4.4",
+   "date": "2026-12-28",
+   "notes": [
+    "Updating the launcher with Minecraft open swaps the old Aura in the game for the new one."
+   ]
+  },
+  {
+   "version": "1.4.3",
+   "date": "2026-12-28",
+   "notes": [
+    "Aura's tab list only shows in games, waiting lobbies and replays. Lobbies, SkyBlock and Housing keep the game's own.",
+    "Lunar's badges after names are back, ping is always a number, and headings and counts line up.",
+    "Stars, levels and titles have the same colours as on Hypixel."
+   ]
+  },
+  {
+   "version": "1.4.2",
+   "date": "2026-12-28",
+   "notes": [
+    "The Social page was finished, with stars drawn in the game's own font."
+   ]
+  },
+  {
+   "version": "1.4.1",
+   "date": "2026-12-28",
+   "notes": [
+    "The menu shows the whole version number."
+   ]
+  },
+  {
+   "version": "1.4.0",
+   "date": "2026-12-28",
+   "notes": [
+    "New Social page: everyone in your lobby with their stats, and buttons to add or invite them."
+   ]
+  },
+  {
+   "version": "1.3.0",
+   "date": "2026-12-28",
+   "notes": [
+    "New Right Shift menu: a sidebar, cards that open in place and a search over everything.",
+    "Tab list columns are picked from one list and dragged into order."
+   ]
+  },
+  {
+   "version": "1.2.3",
+   "date": "2026-12-28",
+   "notes": [
+    "Tagged players get an icon before the team letter above their heads. Stats above heads are gone."
+   ]
+  },
+  {
+   "version": "1.2.2",
+   "date": "2026-12-28",
+   "notes": [
+    "Nine settings that did little were removed, among them Tab Ping, name highlights, the dodge ranks and stat rule, and the animations switch."
+   ]
+  },
+  {
+   "version": "1.2.1",
+   "date": "2026-12-28",
+   "notes": [
+    "The launcher's second set of pages (Control Panel, Console, Stats) was removed."
+   ]
+  },
+  {
+   "version": "1.2.0",
+   "date": "2026-12-28",
+   "notes": [
+    "All alerts use one new notification card, and requests are answered with Y and N."
+   ]
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Anticheat: all 18 checks, the recorder and the server lag line. A new, smaller one came in 1.7.0.",
+    "Bed Wars and SkyWars extras: corruption chance, kill counter, compass arrows, boxing hit lead, teammate item line, trap reminder, pearl and shout cooldowns, quick buy hotkeys, drop protection, the pop-up map card at game start (rush info stayed) and bow hit distance.",
+    "Chat and sound: Quick Maths, Auto GG and GL, chat logging, styled lobby joins, party warnings, muted lobby sounds and the block hit sound.",
+    "Screen: Streamer Mode, session and text widgets, sidebar edits, team hitboxes and the Lunar extras.",
+    "Menus: the chest settings menu, in-game profiles, menu blur and custom command hotkeys.",
+    "Commands: .names, .owners, .socials, .lb, .sw, .dl, .session, .maps, the daily, weekly and monthly stats and the single stat commands.",
+    "Stats: Duels cards and match reports, the game summary, own stats at game start, column layouts for modes other than Bed Wars, highlight rules, tab sorting and team grouping."
+   ]
+  },
+  {
+   "version": "0.34.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Player stats work without a Hypixel key, from other sources, with a note on how old they are. The launcher no longer asks for that key before it starts.",
+    "Command answers are one short line, with the details under the mouse, and every lookup says right away that it is working.",
+    ".alts compares quick buys, warns about popular ones and explains each match under the mouse.",
+    ".lastseen shows the last game, usual hours and client.",
+    ".dn can look for several things at once, and its best match only comes from Bed Wars.",
+    "The tab list shows estimated winstreaks and pings, and guild tags.",
+    "Ban alerts are back, and unbans are told too.",
+    "Map info shows on screen instead of in chat, and chat got quieter in general.",
+    "Autocomplete only offers commands that exist.",
+    "Commands say when an account never joined Hypixel or has no guild, and your own name always works.",
+    ".status was removed."
+   ]
+  },
+  {
+   "version": "0.33.0",
+   "date": "2026-12-27",
+   "notes": [
+    "Invite codes and the shared server are gone: everyone uses their own keys.",
+    ".alts asks more sources, Aurora tags need no key, and hidden winstreaks get an estimate.",
+    "New commands: .lastseen, .quickbuy, .socials, .maps and .owners (the last three left again in 1.0.0)."
+   ]
+  },
+  {
+   "version": "0.32.0",
+   "date": "2026-12-26",
+   "notes": [
+    "The launcher got a box for an invite code. Gone again in 0.33.0."
+   ]
+  },
+  {
+   "version": "0.31.0",
+   "date": "2026-12-26",
+   "notes": [
+    "New .cosmetics command.",
+    "TrickAPI joined the tag checks and nick lookups.",
+    "Ban alerts and .watch were removed. They came back in 0.34.0."
+   ]
+  },
+  {
+   "version": "0.30.0",
+   "date": "2026-12-26",
+   "notes": [
+    "Nick lookups through your own Denicker key."
+   ]
+  },
+  {
+   "version": "0.29.0",
+   "date": "2026-12-26",
+   "notes": [
+    "New launcher home screen.",
+    "The injected client is the default, with a picker for Injectable or Proxy.",
+    "The update channel you choose is saved properly."
+   ]
+  },
+  {
+   "version": "0.28.0",
+   "date": "2026-12-26",
+   "notes": [
+    ".ping averages every service, and .tags, the hover and .sniper check name each service they asked.",
+    "Missing and refused keys are always said, and so is a Hypixel that does not answer.",
+    ".dn puts the best match first."
+   ]
+  },
+  {
+   "version": "0.27.0",
+   "date": "2026-12-26",
+   "notes": [
+    "Four more tag services, and old names from WatcherTag.",
+    "Every key in the launcher has a button to the page where you get one.",
+    "Notes from Duel no longer count as tags."
+   ]
+  },
+  {
+   "version": "0.26.0",
+   "date": "2026-12-26",
+   "notes": [
+    "Daily Rewards: see and claim the cards in the game.",
+    ".alts finds similar names and says how likely each match is."
+   ]
+  },
+  {
+   "version": "0.25.0",
+   "date": "2026-12-26",
+   "notes": [
+    "The launcher and the injected client share one version number from here on.",
+    "Tracked Nicks: names you block on Hypixel are remembered, and you are told when one shows up.",
+    "Middle-Click Shop also covers right clicks.",
+    "Unload keeps Aura out of the game until you press Launch again.",
+    "From the two days before, with no number of their own: stacking chat lines, plain command answers, the new .compare, a new look for boxes, Lunar logos and team letters in the tab list, lookups with your own keys, and the end of the Slumber Hotel tools."
+   ]
+  },
+  {
+   "version": "0.24.0",
+   "date": "2026-12-24",
+   "notes": [
+    "Menu: opens in the game with Right Shift, rebuilt three times (2026-11-16, 2026-11-17 and 2026-12-24), with lists you can edit, hotkeys, animations, a reset and an unload button.",
+    "Screen: widgets, timers and pop-ups drawn on the game itself, request cards, and F1 hides all of it.",
+    "Tab list: Aura's own, with real ping, the resource pack loading by itself, and party badges.",
+    "Players: nicked players revealed, your own nick recognised, .remap, alerts that leave out your own team, autododge with party warp, and stats in replays.",
+    "Bed Wars: map info, potion and trap alerts, Purchase Emojis, Middle-Click Shop, dragon and fireball hitboxes, and switches for particles and your own footsteps.",
+    "Under the hood: the game mode comes from Hypixel's Mod API, other servers are recognised, keys are stored encrypted, and crashes leave a local log.",
+    "Launcher: bug reports from the dashboard, Log out in the account menu, a top bar that fits, a window of fixed size, and Seraph removed.",
+    "Built in this time and taken out again later: match reports, Duels cards, the first Anticheat, Streamer Mode, chat extras like Auto GG and Quick Maths, and the chest settings menu."
+   ]
+  }
+ ]
+}
