@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.17.1",
+   "date": "2026-12-30",
+   "notes": "### Changes\n- The list of open games to choose from no longer shows when each game was opened.\n"
+  },
+  {
    "version": "1.17.0",
    "date": "2026-12-30",
    "notes": "### New\n- With more than one Minecraft open, the launcher asks which one Aura should join and shows each window's title and when it was opened. Auto launch still picks one by itself.\n### Fixes\n- A game you stopped Aura in no longer shows as running after you use Aura in another one.\n"
