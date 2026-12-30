@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.14.16",
+   "date": "2026-12-30",
+   "notes": "### Removed\n- The Profiles tab is gone from the launcher. Your settings are not affected.\n"
+  },
+  {
    "version": "1.14.15",
    "date": "2026-12-30",
    "notes": "### Fixes\n- Notes and console lines on the dashboard use the free space below them instead of being cut off after one line.\n"
