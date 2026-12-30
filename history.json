@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.15.1",
+   "date": "2026-12-30",
+   "notes": "### Removed\n- Aura no longer shows your game on your Discord profile, and its setting is gone from the launcher.\n"
+  },
+  {
    "version": "1.15.0",
    "date": "2026-12-30",
    "notes": "### New\n- Changelogs has its own tab in the bottom bar, and the dashboard card uses the freed space to show more notes.\n### Fixes\n- The 24 Hours choice of Log Auto-Cleanup now really deletes old log files.\n### Changes\n- Checking for updates moved from the dashboard to Settings > Information, next to your installed version.\n- The Proxy port setting only shows when Launch is set to Proxy.\n### Removed\n- The Auto start setting is gone from the launcher. It had been greyed out for a while.\n- The Session Tracker Mode setting is gone. Your Discord status always counts your session itself.\n"
