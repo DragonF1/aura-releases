@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.17.0",
+   "date": "2026-12-30",
+   "notes": "### New\n- With more than one Minecraft open, the launcher asks which one Aura should join and shows each window's title and when it was opened. Auto launch still picks one by itself.\n### Fixes\n- A game you stopped Aura in no longer shows as running after you use Aura in another one.\n"
+  },
+  {
    "version": "1.16.1",
    "date": "2026-12-30",
    "notes": "### Fixes\n- The launcher now notices when Aura is already running in your game after you close and reopen it, even if it's another version, and you can stop it from there.\n"
