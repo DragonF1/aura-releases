@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.18.2",
+   "date": "2026-12-30",
+   "notes": "### Changes\n- The setup tour no longer calls every API key optional: it says you need Hypixel, or a Coral key that can read player data.\n"
+  },
+  {
    "version": "1.18.1",
    "date": "2026-12-30",
    "notes": "### Changes\n- The setup tour now shows every API key instead of only Hypixel, and says which ones get you live stats.\n"
