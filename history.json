@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.17.2",
+   "date": "2026-12-30",
+   "notes": "### Changes\n- Injectable no longer carries a beta label when you choose what to launch.\n"
+  },
+  {
    "version": "1.17.1",
    "date": "2026-12-30",
    "notes": "### Changes\n- The list of open games to choose from no longer shows when each game was opened.\n"
