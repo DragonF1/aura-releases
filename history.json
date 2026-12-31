@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.21.1",
+   "date": "2026-12-31",
+   "notes": "### New\n- An Off choice in every Chat or Notification switch.\n### Fixes\n- Alerts set to Off are now fully silent: no sniper sound, no \"the nick is\" line, no auto requeue note.\n"
+  },
+  {
    "version": "1.21.0",
    "date": "2026-12-31",
    "notes": "### New\n- .avg shows your finals, beds, kills and deaths per game this session.\n- .height shows the height limit of the map you're on, or of any map you name.\n- The height limit and the blocks you have left to it show above your hotbar in Bed Wars.\n"
