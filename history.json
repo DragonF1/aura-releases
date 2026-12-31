@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.18.5",
+   "date": "2026-12-30",
+   "notes": "### Changes\n- The in-game menu shows the full AURA logo at the top.\n### Removed\n- The Main Colour and Accent Colour settings are gone: the [AURA] tag in chat always has AURA's own colours.\n"
+  },
+  {
    "version": "1.18.4",
    "date": "2026-12-30",
    "notes": "### Fixes\n- The menu no longer shows two mouse pointers at once.\n### Changes\n- The in-game menu shows the Aura logo, with the name in Aura's colour.\n"
