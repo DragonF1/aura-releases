@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.18.6",
+   "date": "2026-12-31",
+   "notes": "### Fixes\n- The menu opens with the mouse where you last had it, not in the middle of the screen.\n### Changes\n- New icons in the launcher and the in-game menu.\n"
+  },
+  {
    "version": "1.18.5",
    "date": "2026-12-30",
    "notes": "### Changes\n- The in-game menu shows the full AURA logo at the top.\n### Removed\n- The Main Colour and Accent Colour settings are gone: the [AURA] tag in chat always has AURA's own colours.\n"
