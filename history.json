@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.18.4",
+   "date": "2026-12-30",
+   "notes": "### Fixes\n- The menu no longer shows two mouse pointers at once.\n### Changes\n- The in-game menu shows the Aura logo, with the name in Aura's colour.\n"
+  },
+  {
    "version": "1.18.3",
    "date": "2026-12-30",
    "notes": "### Fixes\n- The menu no longer loses its Games category, and your settings are the same wherever you play.\n- The launcher now says when Hypixel refused your API key, and no longer calls a key wrong just because Hypixel didn't answer.\n### Changes\n- \"Quiet After an Alert\" now starts at 1, 2, 3, 4 and 5 seconds.\n- The Changelogs page is now one list with every update, instead of separate Launcher and Proxy tabs.\n"
