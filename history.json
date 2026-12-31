@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.19.0",
+   "date": "2026-12-31",
+   "notes": "### New\n- Session page in the in-game menu: your Bed Wars stats since you started playing, per hour and per game, with your last games.\n- Pause your session and nothing counts until you resume it.\n- Earlier sessions are kept: open one on the Session page or type .sessions.\n- Share a session with your party from the page or with .session share.\n### Changes\n- .session answers with one short line: hover a number for everything behind it.\n### Removed\n- The Session Stats box on the game screen is gone: the Session page takes its place.\n"
+  },
+  {
    "version": "1.18.6",
    "date": "2026-12-31",
    "notes": "### Fixes\n- The menu opens with the mouse where you last had it, not in the middle of the screen.\n### Changes\n- New icons in the launcher and the in-game menu.\n"
