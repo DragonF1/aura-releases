@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.21.0",
+   "date": "2026-12-31",
+   "notes": "### New\n- .avg shows your finals, beds, kills and deaths per game this session.\n- .height shows the height limit of the map you're on, or of any map you name.\n- The height limit and the blocks you have left to it show above your hotbar in Bed Wars.\n"
+  },
+  {
    "version": "1.20.0",
    "date": "2026-12-31",
    "notes": "### New\n- Your own panorama in the launcher: pick a resource pack or the panorama pictures in Settings.\n- After each Bed Wars game, chat shows what it did to your stats, in place of Hypixel's reward summary.\n### Fixes\n- Aura now connects in plain Minecraft 1.8.9 too, without a client like Lunar.\n"
