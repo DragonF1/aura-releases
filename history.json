@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.20.0",
+   "date": "2026-12-31",
+   "notes": "### New\n- Your own panorama in the launcher: pick a resource pack or the panorama pictures in Settings.\n- After each Bed Wars game, chat shows what it did to your stats, in place of Hypixel's reward summary.\n### Fixes\n- Aura now connects in plain Minecraft 1.8.9 too, without a client like Lunar.\n"
+  },
+  {
    "version": "1.19.0",
    "date": "2026-12-31",
    "notes": "### New\n- Session page in the in-game menu: your Bed Wars stats since you started playing, per hour and per game, with your last games.\n- Pause your session and nothing counts until you resume it.\n- Earlier sessions are kept: open one on the Session page or type .sessions.\n- Share a session with your party from the page or with .session share.\n### Changes\n- .session answers with one short line: hover a number for everything behind it.\n### Removed\n- The Session Stats box on the game screen is gone: the Session page takes its place.\n"
