@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.22.2",
+   "date": "2027-01-01",
+   "notes": "### Fixes\n- Nicked players with 1,000 or more final kills in their kill message are looked up with the right number, and their numbered bed breaks count too.\n### Changes\n- Glorious Kill Lines replaces Golden Kill Lines: your own final kills and bed breaks in Bed Wars read like Hypixel's Glorious messages, with your total in the line.\n"
+  },
+  {
    "version": "1.22.1",
    "date": "2027-01-01",
    "notes": "### Changes\n- Last Games and Past Sessions on the Session page show five rows each and scroll smoothly through the rest.\n"
