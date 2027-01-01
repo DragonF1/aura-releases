@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.23.1",
+   "date": "2027-01-01",
+   "notes": "### Changes\n- Rainbow Kill Messages replaces Glorious Kill Lines: your own Bed Wars kills, final kills and bed breaks show in rainbow colours with your total, and plain kills are now included.\n### Removed\n- Rainbow Chat, which coloured the messages you type.\n"
+  },
+  {
    "version": "1.23.0",
    "date": "2027-01-01",
    "notes": "### New\n- Threats: an alert and a red mark in the tab list for strong Bed Wars players, by a minimum FKDR and stars you set. Autododge can leave for them too.\n- Bed Wars has Aura's own scoreboard, in games and in the lobby: every team with players left in red once the bed is gone, your finals, wins, tokens and tickets in full, and server speed and ping. It has its own switch.\n### Changes\n- On every other Hypixel scoreboard the last row now shows server speed and your ping instead of the address.\n- Server TPS is now one switch, TPS in Tab List, since the scoreboard always shows it.\n### Fixes\n- Server TPS now shows on the scoreboard right away when you launch Aura while already in a lobby or game.\n"
