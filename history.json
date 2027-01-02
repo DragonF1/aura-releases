@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.27.0",
+   "date": "2027-01-02",
+   "notes": "### New\n- Party commands take the nicknames you gave friends with /friend nickname.\n### Changes\n- The Aura badge is now Aura's animated logo, instead of the aqua flame, spinning gem and lightning.\n### Removed\n- Aura no longer replaces your client's logo with its own.\n- The badge and logo settings are gone from the launcher: turn the badge on in the in-game menu, under Icons.\n"
+  },
+  {
    "version": "1.26.2",
    "date": "2027-01-02",
    "notes": "### Fixes\n- Your Aura badge now really replaces the badge your client shows above your head.\n- Your Aura badge also shows above your head when your client has its own badges turned off.\n"
@@ -23,7 +28,7 @@
   {
    "version": "1.24.0",
    "date": "2027-01-01",
-   "notes": "### New\n- Your row in Aura's tab list can have an animated Aura logo, and an aqua flame, spinning gem, lightning or your own PNG or GIF as its badge. Pick them in the launcher's settings. They show in games, and only you see them.\n- Player Overlay: a small list on your screen with the stats, ping and tags of players you pick. Click a name in chat or use .ov add <name> to add them, or tick who goes on it automatically, such as your party, queue chat or whoever killed you. Hover for more, right click to remove.\n### Fixes\n- The book Hypixel opens with your daily reward link no longer stays on screen when Daily Rewards is on.\n- Your ping now shows at the bottom of the scoreboard, also when Hypixel doesn't answer Aura's usual way of measuring it or the tab list is off.\n- Every Bed Wars star Aura shows now uses the star and colors that player picked on Hypixel. The setting that could turn this off is gone.\n- Finals, Wins and their ratios on the Bed Wars lobby scoreboard now use the same colors as the tab list.\n- The level bar on the Bed Wars lobby scoreboard now shows the same progress as Hypixel's own.\n### Changes\n- Your level on Aura's Bed Wars lobby scoreboard now has your star next to the number, in the star and colors you picked on Hypixel.\n"
+   "notes": "### New\n- Your row in Aura's tab list can have an animated Aura logo, and an aqua flame, spinning gem or lightning as its badge. Pick them in the launcher's settings. They show in games, and only you see them.\n- Player Overlay: a small list on your screen with the stats, ping and tags of players you pick. Click a name in chat or use .ov add <name> to add them, or tick who goes on it automatically, such as your party, queue chat or whoever killed you. Hover for more, right click to remove.\n### Fixes\n- The book Hypixel opens with your daily reward link no longer stays on screen when Daily Rewards is on.\n- Your ping now shows at the bottom of the scoreboard, also when Hypixel doesn't answer Aura's usual way of measuring it or the tab list is off.\n- Every Bed Wars star Aura shows now uses the star and colors that player picked on Hypixel. The setting that could turn this off is gone.\n- Finals, Wins and their ratios on the Bed Wars lobby scoreboard now use the same colors as the tab list.\n- The level bar on the Bed Wars lobby scoreboard now shows the same progress as Hypixel's own.\n### Changes\n- Your level on Aura's Bed Wars lobby scoreboard now has your star next to the number, in the star and colors you picked on Hypixel.\n"
   },
   {
    "version": "1.23.1",
