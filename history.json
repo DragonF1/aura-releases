@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.26.1",
+   "date": "2027-01-02",
+   "notes": "### Fixes\n- Your client's own logo and badge come back above your head when you turn Aura's off.\n### Changes\n- Your Aura name badge now takes the place of your client's own badge, above your head and in its tab list. Everything else your client draws there stays the way you set it up, so Aura's logo only shows above your head when your client draws nothing there.\n"
+  },
+  {
    "version": "1.26.0",
    "date": "2027-01-02",
    "notes": "### New\n- Your Aura logo and name badge also show above your own head in third person, and both can be turned on and off in the in-game menu, under Icons.\n### Fixes\n- The Requeue Countdown menu is as wide as its text again instead of filling the whole row.\n- Generator icons, health hearts, the dragon and fireball hitboxes and the two particle settings have their descriptions back.\n### Changes\n- Settings with two choices, such as Dead Teams, Height Limit, Kaomoji and Map Filter, are now a slider you click a side of instead of a menu.\n- The Recent Games menu of /replay shows your result, numbers, teammates and clips in Hypixel's own layout, above the \"Click to view\" line, and tells games on the same map apart by their server\n"
