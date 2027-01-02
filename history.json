@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.24.0",
+   "date": "2027-01-01",
+   "notes": "### New\n- Your row in Aura's tab list can have an animated Aura logo, and an aqua flame, spinning gem, lightning or your own PNG or GIF as its badge. Pick them in the launcher's settings. They show in games, and only you see them.\n- Player Overlay: a small list on your screen with the stats, ping and tags of players you pick. Click a name in chat or use .ov add <name> to add them, or tick who goes on it automatically, such as your party, queue chat or whoever killed you. Hover for more, right click to remove.\n### Fixes\n- The book Hypixel opens with your daily reward link no longer stays on screen when Daily Rewards is on.\n### Changes\n- Your level on Aura's Bed Wars lobby scoreboard now has its star next to the number.\n"
+  },
+  {
    "version": "1.23.1",
    "date": "2027-01-01",
    "notes": "### Changes\n- Rainbow Kill Messages replaces Glorious Kill Lines: your own Bed Wars kills, final kills and bed breaks show in rainbow colours with your total, and plain kills are now included.\n### Removed\n- Rainbow Chat, which coloured the messages you type.\n"
