@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.27.1",
+   "date": "2027-01-02",
+   "notes": "### Fixes\n- The RESPAWNED! title now really turns into SPLIT! when a teammate dies while you wait to respawn.\n### Changes\n- Aura's Bed Wars scoreboard now has just AURA as its title, and the game's name in parentheses next to the date.\n"
+  },
+  {
    "version": "1.27.0",
    "date": "2027-01-02",
    "notes": "### New\n- Party commands take the nicknames you gave friends with /friend nickname.\n### Changes\n- The Aura badge is now Aura's animated logo, instead of the aqua flame, spinning gem and lightning.\n### Removed\n- Aura no longer replaces your client's logo with its own.\n- The badge and logo settings are gone from the launcher: turn the badge on in the in-game menu, under Icons.\n"
