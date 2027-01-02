@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.28.0",
+   "date": "2027-01-02",
+   "notes": "### New\n- Typing an Aura command in chat opens a list of what fits. Tab fills it in, the arrow keys choose, Esc hides it.\n### Fixes\n- The bed countdown now starts when a whole enemy team leaves, also when they were gone right from the start.\n### Changes\n- The Changelogs card and bug reports in the launcher now have plain text titles, without icons.\n- The AURA title on the Bed Wars scoreboard now looks the same in games as in the lobby, moving colors included.\n- Notifications now leave after 3 seconds instead of 5.\n- Countdowns are now square tiles with the real Minecraft item and a ring that empties, in two rows, instead of a text box.\n"
+  },
+  {
    "version": "1.27.1",
    "date": "2027-01-02",
    "notes": "### Fixes\n- The RESPAWNED! title now really turns into SPLIT! when a teammate dies while you wait to respawn.\n### Changes\n- Aura's Bed Wars scoreboard now has just AURA as its title, and the game's name in parentheses next to the date.\n"
