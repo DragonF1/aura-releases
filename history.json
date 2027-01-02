@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.26.2",
+   "date": "2027-01-02",
+   "notes": "### Fixes\n- Your Aura badge now really replaces the badge your client shows above your head.\n- Your Aura badge also shows above your head when your client has its own badges turned off.\n"
+  },
+  {
    "version": "1.26.1",
    "date": "2027-01-02",
    "notes": "### Fixes\n- Your client's own logo and badge come back above your head when you turn Aura's off.\n### Changes\n- Your Aura name badge now takes the place of your client's own badge, above your head and in its tab list. Everything else your client draws there stays the way you set it up, so Aura's logo only shows above your head when your client draws nothing there.\n"
