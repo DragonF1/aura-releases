@@ -1,14 +1,19 @@
 {
  "versions": [
   {
+   "version": "1.25.0",
+   "date": "2027-01-01",
+   "notes": "### New\n- Picked Prestige Colors is back, under Tab List: turn it off to show Hypixel's default colors and star for every Bed Wars level instead of the ones each player picked.\n- Bed Wars stars now show the brackets, bold numbers, underline and struck brackets a player picked on Hypixel, everywhere Aura shows a star. This is part of Picked Prestige Colors. Aura's scoreboard has no brackets around the level, so it shows the rest.\n### Fixes\n- The Player Overlay now shows the game's own star next to a level, including the picked stars that were missing.\n- Queue Stats and clicking a name in chat now also work for players whose star has other brackets or none.\n### Changes\n- Everything in the menu and in chat now uses American spelling.\n"
+  },
+  {
    "version": "1.24.0",
    "date": "2027-01-01",
-   "notes": "### New\n- Your row in Aura's tab list can have an animated Aura logo, and an aqua flame, spinning gem, lightning or your own PNG or GIF as its badge. Pick them in the launcher's settings. They show in games, and only you see them.\n- Player Overlay: a small list on your screen with the stats, ping and tags of players you pick. Click a name in chat or use .ov add <name> to add them, or tick who goes on it automatically, such as your party, queue chat or whoever killed you. Hover for more, right click to remove.\n### Fixes\n- The book Hypixel opens with your daily reward link no longer stays on screen when Daily Rewards is on.\n- Your ping now shows at the bottom of the scoreboard, also when Hypixel doesn't answer Aura's usual way of measuring it or the tab list is off.\n- Every Bed Wars star Aura shows now uses the star and colours that player picked on Hypixel. The setting that could turn this off is gone.\n- Finals, Wins and their ratios on the Bed Wars lobby scoreboard now use the same colours as the tab list.\n- The level bar on the Bed Wars lobby scoreboard now shows the same progress as Hypixel's own.\n### Changes\n- Your level on Aura's Bed Wars lobby scoreboard now has your star next to the number, in the star and colours you picked on Hypixel.\n"
+   "notes": "### New\n- Your row in Aura's tab list can have an animated Aura logo, and an aqua flame, spinning gem, lightning or your own PNG or GIF as its badge. Pick them in the launcher's settings. They show in games, and only you see them.\n- Player Overlay: a small list on your screen with the stats, ping and tags of players you pick. Click a name in chat or use .ov add <name> to add them, or tick who goes on it automatically, such as your party, queue chat or whoever killed you. Hover for more, right click to remove.\n### Fixes\n- The book Hypixel opens with your daily reward link no longer stays on screen when Daily Rewards is on.\n- Your ping now shows at the bottom of the scoreboard, also when Hypixel doesn't answer Aura's usual way of measuring it or the tab list is off.\n- Every Bed Wars star Aura shows now uses the star and colors that player picked on Hypixel. The setting that could turn this off is gone.\n- Finals, Wins and their ratios on the Bed Wars lobby scoreboard now use the same colors as the tab list.\n- The level bar on the Bed Wars lobby scoreboard now shows the same progress as Hypixel's own.\n### Changes\n- Your level on Aura's Bed Wars lobby scoreboard now has your star next to the number, in the star and colors you picked on Hypixel.\n"
   },
   {
    "version": "1.23.1",
    "date": "2027-01-01",
-   "notes": "### Changes\n- Rainbow Kill Messages replaces Glorious Kill Lines: your own Bed Wars kills, final kills and bed breaks show in rainbow colours with your total, and plain kills are now included.\n### Removed\n- Rainbow Chat, which coloured the messages you type.\n"
+   "notes": "### Changes\n- Rainbow Kill Messages replaces Glorious Kill Lines: your own Bed Wars kills, final kills and bed breaks show in rainbow colors with your total, and plain kills are now included.\n### Removed\n- Rainbow Chat, which colored the messages you type.\n"
   },
   {
    "version": "1.23.0",
@@ -28,7 +33,7 @@
   {
    "version": "1.22.0",
    "date": "2027-01-01",
-   "notes": "### New\n- Mute Lobby Music, under Visuals & Sound, silences the music gadgets play in Hypixel lobbies.\n- .tps, and a Server TPS setting that shows the server's speed in the tab list or on the scoreboard.\n- Sword Guard: no buying a sword that is no better than the one you carry.\n- Only My Kill Dings: other players' kill dings in Bed Wars stay silent.\n- The stats after a game show your star, your winstreak and a message for a new prestige.\n- Day, week, month and year totals on the Session page, and .daily, .weekly, .monthly and .yearly.\n- Your session shows each mode, your queue time and the numbers Hypixel has not confirmed yet.\n- .session history looks back at past sessions and their games.\n- Player stats are saved between games and restarts, so players seen before show up at once.\n- A warning when a party member did not arrive in your game with you, with .split test and .split dismiss.\n- .rp <team colour> reports a whole enemy Bed Wars team, and .rp cancel stops it.\n- Choose whether the queue nick alert comes after 1, 2 or 3 seconds.\n- Aura remembers who was behind a nick and offers that name when you meet it again.\n- .denick party asks which party member is nicked when it isn't clear.\n- .denick test finals and .denick test messages preview the denick messages.\n- .tag, .addtag and .removetag add, change and remove player tags on Coral (Urchin) with your own key.\n- The Recent Games menu of /replay shows your result, kills, finals, beds and teammates for each game.\n- .clip saves a moment of your game with a note, shown on that game in /replay.\n- Your own Bed Wars final kills and bed breaks show as a gold line in your chat.\n- Rainbow Chat shows your own messages in rainbow colours, only on your screen.\n- Anticheat spots players who hang frozen in the air while still swinging (Stasis, low certainty).\n- .recordcheat <player> saves what a player does to a file for tuning Anticheat.\n### Fixes\n- Queue Stats works again: when someone chats in a waiting lobby, their stats show in chat right away. Mentions of your name and Party Finder now spot players with a rank too.\n- Parties and nicked players are marked in the tab list again while you wait for a game.\n- Ping is an average of the last seven days instead of one single measurement.\n- Symbols in names and ranks show in the tab list instead of an empty spot.\n- Teammates stay together in the tab list, on every team.\n- Taking the Ping column out of the tab list now really hides ping.\n- .calc reads short numbers such as 100k, 1.5m and 2b.\n- A nick who rejoins your queue is no longer announced twice.\n### Changes\n- .tags keeps services that gave no answer out of chat; hover the message to see them.\n- .pl shows only people you have not seen yet for that game, and never yourself.\n- The Session page shows 3 games and past sessions until you ask for more, and .session shows your winstreak.\n- After-game stats and .avg show the Aura tag once.\n- Middle-Click Shop buys faster: the default click delay is 100ms, with a new 50ms choice.\n- Anticheat's Autoblock check is less likely to accuse honest block hitting or react to lag.\n- Anticheat's Scaffold check also weighs arm swings, view, speed and sneaking.\n"
+   "notes": "### New\n- Mute Lobby Music, under Visuals & Sound, silences the music gadgets play in Hypixel lobbies.\n- .tps, and a Server TPS setting that shows the server's speed in the tab list or on the scoreboard.\n- Sword Guard: no buying a sword that is no better than the one you carry.\n- Only My Kill Dings: other players' kill dings in Bed Wars stay silent.\n- The stats after a game show your star, your winstreak and a message for a new prestige.\n- Day, week, month and year totals on the Session page, and .daily, .weekly, .monthly and .yearly.\n- Your session shows each mode, your queue time and the numbers Hypixel has not confirmed yet.\n- .session history looks back at past sessions and their games.\n- Player stats are saved between games and restarts, so players seen before show up at once.\n- A warning when a party member did not arrive in your game with you, with .split test and .split dismiss.\n- .rp <team color> reports a whole enemy Bed Wars team, and .rp cancel stops it.\n- Choose whether the queue nick alert comes after 1, 2 or 3 seconds.\n- Aura remembers who was behind a nick and offers that name when you meet it again.\n- .denick party asks which party member is nicked when it isn't clear.\n- .denick test finals and .denick test messages preview the denick messages.\n- .tag, .addtag and .removetag add, change and remove player tags on Coral (Urchin) with your own key.\n- The Recent Games menu of /replay shows your result, kills, finals, beds and teammates for each game.\n- .clip saves a moment of your game with a note, shown on that game in /replay.\n- Your own Bed Wars final kills and bed breaks show as a gold line in your chat.\n- Rainbow Chat shows your own messages in rainbow colors, only on your screen.\n- Anticheat spots players who hang frozen in the air while still swinging (Stasis, low certainty).\n- .recordcheat <player> saves what a player does to a file for tuning Anticheat.\n### Fixes\n- Queue Stats works again: when someone chats in a waiting lobby, their stats show in chat right away. Mentions of your name and Party Finder now spot players with a rank too.\n- Parties and nicked players are marked in the tab list again while you wait for a game.\n- Ping is an average of the last seven days instead of one single measurement.\n- Symbols in names and ranks show in the tab list instead of an empty spot.\n- Teammates stay together in the tab list, on every team.\n- Taking the Ping column out of the tab list now really hides ping.\n- .calc reads short numbers such as 100k, 1.5m and 2b.\n- A nick who rejoins your queue is no longer announced twice.\n### Changes\n- .tags keeps services that gave no answer out of chat; hover the message to see them.\n- .pl shows only people you have not seen yet for that game, and never yourself.\n- The Session page shows 3 games and past sessions until you ask for more, and .session shows your winstreak.\n- After-game stats and .avg show the Aura tag once.\n- Middle-Click Shop buys faster: the default click delay is 100ms, with a new 50ms choice.\n- Anticheat's Autoblock check is less likely to accuse honest block hitting or react to lag.\n- Anticheat's Scaffold check also weighs arm swings, view, speed and sneaking.\n"
   },
   {
    "version": "1.21.1",
@@ -58,12 +63,12 @@
   {
    "version": "1.18.5",
    "date": "2026-12-30",
-   "notes": "### Changes\n- The in-game menu shows the full AURA logo at the top.\n### Removed\n- The Main Colour and Accent Colour settings are gone: the [AURA] tag in chat always has AURA's own colours.\n"
+   "notes": "### Changes\n- The in-game menu shows the full AURA logo at the top.\n### Removed\n- The Main Color and Accent Color settings are gone: the [AURA] tag in chat always has AURA's own colors.\n"
   },
   {
    "version": "1.18.4",
    "date": "2026-12-30",
-   "notes": "### Fixes\n- The menu no longer shows two mouse pointers at once.\n### Changes\n- The in-game menu shows the Aura logo, with the name in Aura's colour.\n"
+   "notes": "### Fixes\n- The menu no longer shows two mouse pointers at once.\n### Changes\n- The in-game menu shows the Aura logo, with the name in Aura's color.\n"
   },
   {
    "version": "1.18.3",
@@ -118,7 +123,7 @@
   {
    "version": "1.15.0",
    "date": "2026-12-30",
-   "notes": "### New\n- Changelogs has its own tab in the bottom bar, and the dashboard card uses the freed space to show more notes.\n### Fixes\n- The 24 Hours choice of Log Auto-Cleanup now really deletes old log files.\n### Changes\n- Checking for updates moved from the dashboard to Settings > Information, next to your installed version.\n- The Proxy port setting only shows when Launch is set to Proxy.\n### Removed\n- The Auto start setting is gone from the launcher. It had been greyed out for a while.\n- The Session Tracker Mode setting is gone. Your Discord status always counts your session itself.\n"
+   "notes": "### New\n- Changelogs has its own tab in the bottom bar, and the dashboard card uses the freed space to show more notes.\n### Fixes\n- The 24 Hours choice of Log Auto-Cleanup now really deletes old log files.\n### Changes\n- Checking for updates moved from the dashboard to Settings > Information, next to your installed version.\n- The Proxy port setting only shows when Launch is set to Proxy.\n### Removed\n- The Auto start setting is gone from the launcher. It had been grayed out for a while.\n- The Session Tracker Mode setting is gone. Your Discord status always counts your session itself.\n"
   },
   {
    "version": "1.14.16",
@@ -148,7 +153,7 @@
   {
    "version": "1.14.10",
    "date": "2026-12-29",
-   "notes": "### New\n- Your block list is read by itself each time you join Hypixel, out of sight, and Aura speaks up only when a nick came off.\n### Fixes\n- .blocksync works now: it never recognised Hypixel's list before. It also names the setting the way the menu does.\n"
+   "notes": "### New\n- Your block list is read by itself each time you join Hypixel, out of sight, and Aura speaks up only when a nick came off.\n### Fixes\n- .blocksync works now: it never recognized Hypixel's list before. It also names the setting the way the menu does.\n"
   },
   {
    "version": "1.14.9",
@@ -173,12 +178,12 @@
   {
    "version": "1.14.5",
    "date": "2026-12-29",
-   "notes": "### New\n- Tagged players have a skull above their heads, in the colour of their tag.\n"
+   "notes": "### New\n- Tagged players have a skull above their heads, in the color of their tag.\n"
   },
   {
    "version": "1.14.4",
    "date": "2026-12-29",
-   "notes": "### Changes\n- One tag system: whatever a tag service says becomes one of seven Aura tags (CC, BC, CL, CH, SN, SU, AL), with the same letters and colour everywhere.\n- Suspicious players and alts no longer set off an alert.\n"
+   "notes": "### Changes\n- One tag system: whatever a tag service says becomes one of seven Aura tags (CC, BC, CL, CH, SN, SU, AL), with the same letters and color everywhere.\n- Suspicious players and alts no longer set off an alert.\n"
   },
   {
    "version": "1.14.3",
@@ -223,7 +228,7 @@
   {
    "version": "1.12.4",
    "date": "2026-12-29",
-   "notes": "### Changes\n- Request cards moved to the top centre, under the boss bar, and leave after 7 seconds (friend requests after 5). Notifications at the top make room for them.\n"
+   "notes": "### Changes\n- Request cards moved to the top center, under the boss bar, and leave after 7 seconds (friend requests after 5). Notifications at the top make room for them.\n"
   },
   {
    "version": "1.12.3",
@@ -248,7 +253,7 @@
   {
    "version": "1.11.1",
    "date": "2026-12-29",
-   "notes": "### Changes\n- Tags no longer put letters next to names or recolour them in the tab list.\n"
+   "notes": "### Changes\n- Tags no longer put letters next to names or recolor them in the tab list.\n"
   },
   {
    "version": "1.10.3",
@@ -308,7 +313,7 @@
   {
    "version": "1.4.3",
    "date": "2026-12-28",
-   "notes": "### Fixes\n- Lunar's badges after names are back, ping is always a number, and headings and counts line up.\n### Changes\n- Aura's tab list only shows in games, waiting lobbies and replays. Lobbies, SkyBlock and Housing keep the game's own.\n- Stars, levels and titles have the same colours as on Hypixel.\n"
+   "notes": "### Fixes\n- Lunar's badges after names are back, ping is always a number, and headings and counts line up.\n### Changes\n- Aura's tab list only shows in games, waiting lobbies and replays. Lobbies, SkyBlock and Housing keep the game's own.\n- Stars, levels and titles have the same colors as on Hypixel.\n"
   },
   {
    "version": "1.4.2",
@@ -408,7 +413,7 @@
   {
    "version": "0.24.0",
    "date": "2026-12-24",
-   "notes": "### New\n- Menu: opens in the game with Right Shift, rebuilt three times (2026-11-16, 2026-11-17 and 2026-12-24), with lists you can edit, hotkeys, animations, a reset and an unload button.\n- Screen: widgets, timers and pop-ups drawn on the game itself, request cards, and F1 hides all of it.\n- Tab list: Aura's own, with real ping, the resource pack loading by itself, and party badges.\n- Players: nicked players revealed, your own nick recognised, .remap, alerts that leave out your own team, autododge with party warp, and stats in replays.\n- Bed Wars: map info, potion and trap alerts, Purchase Emojis, Middle-Click Shop, dragon and fireball hitboxes, and switches for particles and your own footsteps.\n### Changes\n- Under the hood: the game mode comes from Hypixel's Mod API, other servers are recognised, keys are stored encrypted, and crashes leave a local log.\n- Launcher: bug reports from the dashboard, Log out in the account menu, a top bar that fits, a window of fixed size, and Seraph removed.\n### Removed\n- Built in this time and taken out again later: match reports, Duels cards, the first Anticheat, Streamer Mode, chat extras like Auto GG and Quick Maths, and the chest settings menu.\n"
+   "notes": "### New\n- Menu: opens in the game with Right Shift, rebuilt three times (2026-11-16, 2026-11-17 and 2026-12-24), with lists you can edit, hotkeys, animations, a reset and an unload button.\n- Screen: widgets, timers and pop-ups drawn on the game itself, request cards, and F1 hides all of it.\n- Tab list: Aura's own, with real ping, the resource pack loading by itself, and party badges.\n- Players: nicked players revealed, your own nick recognized, .remap, alerts that leave out your own team, autododge with party warp, and stats in replays.\n- Bed Wars: map info, potion and trap alerts, Purchase Emojis, Middle-Click Shop, dragon and fireball hitboxes, and switches for particles and your own footsteps.\n### Changes\n- Under the hood: the game mode comes from Hypixel's Mod API, other servers are recognized, keys are stored encrypted, and crashes leave a local log.\n- Launcher: bug reports from the dashboard, Log out in the account menu, a top bar that fits, a window of fixed size, and Seraph removed.\n### Removed\n- Built in this time and taken out again later: match reports, Duels cards, the first Anticheat, Streamer Mode, chat extras like Auto GG and Quick Maths, and the chest settings menu.\n"
   }
  ]
 }
