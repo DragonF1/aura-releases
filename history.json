@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "1.26.0",
+   "date": "2027-01-02",
+   "notes": "### New\n- Your Aura logo and name badge also show above your own head in third person, and both can be turned on and off in the in-game menu, under Icons.\n### Fixes\n- The Requeue Countdown menu is as wide as its text again instead of filling the whole row.\n- Generator icons, health hearts, the dragon and fireball hitboxes and the two particle settings have their descriptions back.\n### Changes\n- Settings with two choices, such as Dead Teams, Height Limit, Kaomoji and Map Filter, are now a slider you click a side of instead of a menu.\n- The Recent Games menu of /replay shows your result, numbers, teammates and clips in Hypixel's own layout, above the \"Click to view\" line, and tells games on the same map apart by their server\n"
+  },
+  {
    "version": "1.25.0",
    "date": "2027-01-01",
    "notes": "### New\n- Picked Prestige Colors is back, under Tab List: turn it off to show Hypixel's default colors and star for every Bed Wars level instead of the ones each player picked.\n- Bed Wars stars now show the brackets, bold numbers, underline and struck brackets a player picked on Hypixel, everywhere Aura shows a star. This is part of Picked Prestige Colors. Aura's scoreboard has no brackets around the level, so it shows the rest.\n### Fixes\n- The Player Overlay now shows the game's own star next to a level, including the picked stars that were missing.\n- Queue Stats and clicking a name in chat now also work for players whose star has other brackets or none.\n### Changes\n- Everything in the menu and in chat now uses American spelling.\n"
